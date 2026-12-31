@@ -1,0 +1,16 @@
+:root {
+    color-scheme: light dark;
+    font-family: system-ui, sans-serif;
+    font-size: 112.5%;
+}
+
+body {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+    line-height: 1.6;
+}
+
+h1 {
+    line-height: 1.25;
+}
